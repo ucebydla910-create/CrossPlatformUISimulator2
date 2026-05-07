@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "CrossPlatformUISimulator": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}
